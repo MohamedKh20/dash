@@ -1,0 +1,8 @@
+{
+  "employees": [
+    {"id": "1001", "name": "Ahmed Ali"},
+    {"id": "1002", "name": "Mona Khaled"}
+  ],
+  "attendance": [],
+  "forms": []
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="sidebar">
+  <h2>Dashboard</h2>
+  <ul>
+    <li>Employees</li>
+    <li>Attendance</li>
+    <li>Forms</li>
+  </ul>
+</div>
+<div class="main">
+  <h1>Live Dashboard</h1>
+  <canvas id="attendanceChart"></canvas>
+  <table id="attendanceTable">
+    <thead><tr><th>ID</th><th>Type</th><th>Timestamp</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
